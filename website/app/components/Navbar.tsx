@@ -14,7 +14,7 @@ const Header: React.FC = () => {
             <a href="/Modifications">Modifications</a>
           </li>
           <li>
-            <a href="/">Liste</a>
+            <a href="/liste">Liste</a>
           </li>
         </ul>
       </ul> 
